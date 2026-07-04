@@ -1,0 +1,109 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg,#0F172A,#2563EB);
+}
+.container{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    padding:20px;
+}
+.card{
+    width:380px;
+    background: #fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+.card h1{
+    text-align: center;
+    color:#111;
+    margin-bottom:8px;
+}
+.card p{
+    text-align: center;
+    color:grey;
+    margin-bottom: 25px;
+}
+input[type=email],
+input[password],
+input[text]{
+    width:100%;
+    padding: 14px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;    
+}
+input:focus{
+    border:1px solid #2563EB;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin:10px 0 20px;
+}
+.options a{
+    text-decoration: none;
+    color:#2563EB;
+}
+button{
+    width:100%;
+    padding:14px;
+    background: #2563EB;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size: 16px;
+    cursor:pointer;
+    transition:.3s;
+}
+button:hover{
+    background: #2563EB;
+}
+.line{
+    height:1px;
+    background: #fff;
+    margin:25px 0;
+}
+.social button{
+    margin-bottom: 12px;
+}
+.google{
+    background: #DB4437;
+}
+.github{
+    background: #24292E;
+}
+.signup{
+    text-align: center;
+    margin-top: 20px;
+}
+.signup a{
+    color:#2563EB;
+    text-decoration: none;;
+    font-weight:bold;
+}
+@media(max-width:450px){
+    .card{
+        width:100px;
+    }
+    .options{
+        flex-direction: column;
+        gap:10px;
+        align-items: flex-start;
+    }
+}
+
